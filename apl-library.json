@@ -1,20 +1,20 @@
 {
-  "name": "lazr_config",
-  "package": "lazr.config",
-  "version": "1.0.0",
-  "title": "مكتبة lazr_config — مكتبة lazr للغة APL للغة APL",
-  "description": "مكتبة lazr للغة APL. كلمات عربية للغة APL تلف حزمة lazr.",
-  "entry": "lazr_config_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lazr.config"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lazr_config"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lazr_config"
+ "name": "lazr_config",
+ "package": "lazr.config",
+ "version": "1.0.0",
+ "title": "مكتبة lazr_config للغة APL",
+ "description": "مكتبة lazr للغة APL. كلمات عربية للغة APL تلف حزمة lazr.",
+ "entry": "lazr_config_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lazr.config"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lazr_config"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lazr_config"
 }
